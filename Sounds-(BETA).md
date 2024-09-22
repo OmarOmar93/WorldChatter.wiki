@@ -268,7 +268,7 @@ To activate them just type the Sound Format if using bungeecord and velocity!
 # 1.9.X
 
 ```java
-CAVE("CAVE", "ambient.cave"),
+    CAVE("CAVE", "ambient.cave"),
     WEATHER_RAIN("WEATHER_RAIN", "weather.rain"),
     WEATHER_THUNDER("WEATHER_THUNDER", "entity.lightning.thunder"),
 
