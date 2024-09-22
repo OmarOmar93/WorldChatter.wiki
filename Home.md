@@ -6,5 +6,6 @@ Here you can find the following Pages
 * [MiniMessage Support](https://github.com/OmarOmar93/WorldChatter/wiki/MiniMessage)
 * [Addon Documentation](https://github.com/OmarOmar93/WorldChatterAddonChecker)
 * [Sounds (BETA)](https://github.com/OmarOmar93/WorldChatter/wiki/Sounds-(BETA))
+* [Features Support](https://github.com/OmarOmar93/WorldChatter/wiki/Features-Support)
 
 If none of these are related to your needs join our [Discord Server!](https://discord.gg/xhwBsuNYWA)
