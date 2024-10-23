@@ -1,0 +1,3 @@
+## Why is the message not getting cancelled - Why is WorldChatter Sending 2 messages? - Why do I get kicked when chatting
+The reason is if you're running on a proxy with a signed chat as an example **Velocity**<br/> to avoid getting kicked out of the server you will need to install **SignedVelocity** in your proxy and all servers that you have to be able to work as intended without losing the signing feature<br/>
+### Download [SignedVelocity](https://modrinth.com/plugin/signedvelocity)
