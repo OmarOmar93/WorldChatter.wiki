@@ -253,6 +253,33 @@ Minimessage is a format library allows you to customize the messages and chat ea
 You can head to [This link!](https://docs.advntr.dev/minimessage/format.html) to know how to use it with WorldChatter!
 It's built-in into WorldChatter by Default! from 1.7.X -> latest!
 
+# Permissions
+### worldchatter.admintext
+This enables you in Text Replacement to use special replacements that is only accessible for the player with this permission
+```yml
+texts: # Replaces a certain text with another text
+  enabled: true
+  messages:
+    "heart":
+      text: "<3"
+      replace: "❤"
+      perm: false # anyone can use it
+    "star":
+      text: ":star:"
+      replace: "✮"
+      perm: true # players with the permission only who can use it
+```
+
+### worldchatter.control
+This enables you to use the `wc` or `worldchatter` Command!
+
+### worldchatter.bypass.* 
+This makes the player undetectable depending on what you're using<br/>
+`worldchatter.bypass.antiads` Bypasses the Anti-ADs detection<br/>
+`worldchatter.bypass.anticaps` Bypasses the Anti-Caps detection<br/>
+`worldchatter.bypass.antispam` Bypasses the Anti-Spam detection<br/>
+`worldchatter.bypass.antiswear` Bypasses the Anti-Swear detection<br/>
+`worldchatter.bypass.chatlock` Chat while the chat is locked<br/>
 
 
 
