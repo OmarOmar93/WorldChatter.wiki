@@ -208,16 +208,6 @@ UserMention:
 
 You can find this feature's configurations in `player.yml` file!
 
-# Supported Plug-ins!
-
-## PlaceholderAPI
-When PlaceholderAPI is used it will disable the built-in expressions to prevent conflict between WorldChatter and PlaceholderAPI<br/>
-Almost any text/message you can find the config files is supported by PlaceholderAPI!
-
-## Multiverse-Core
-When Multiverse-Core is enabled only, it will change the %player_place% expression to the World's aliases!<br/>
-it won't work if added with PlaceholderAPI
-
 # Other Configurations!
 
 ## Global Chat
