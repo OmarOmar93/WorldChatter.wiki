@@ -4,8 +4,7 @@ Here you can find the following Pages
 
 * [Addon Documentation](https://github.com/OmarOmar93/WorldChatterAddonChecker)
 * [Features Documentation](https://github.com/OmarOmar93/WorldChatter/wiki/Features-Documentation)
-* [Features Support](https://github.com/OmarOmar93/WorldChatter/wiki/Features-Support)
-* [MiniMessage Support](https://github.com/OmarOmar93/WorldChatter/wiki/MiniMessage)
+* [Features / Plug-ins Support](https://github.com/OmarOmar93/WorldChatter/wiki/Features---Plug%E2%80%90ins-Support)
 * [Placeholders](https://github.com/OmarOmar93/WorldChatter/wiki/Placeholders)
 * [Q&A](https://github.com/OmarOmar93/WorldChatter/wiki/Q&A)
 * [Sounds (BETA)](https://github.com/OmarOmar93/WorldChatter/wiki/Sounds-(BETA))
