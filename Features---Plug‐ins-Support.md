@@ -15,7 +15,8 @@ it won't work if added with PlaceholderAPI
 
 ## ItemsAdder
 ItemsAdder is indeed possible to use in WorldChatter with PlaceholderAPI to use custom ranks and etc!
-refer to the official [ItemAdder Placeholder Documentation](https://itemsadder.devs.beer/plugin-usage/placeholderapi) to learn more!
+refer to the official **[ItemAdder Placeholder Documentation](https://itemsadder.devs.beer/plugin-usage/placeholderapi)** to learn more!
+
 ![image](https://github.com/user-attachments/assets/fd0c793c-3e31-4521-9784-4e320f7826a9)
-Image Reference using [WorldChatter, PlaceHolderAPI, ItemsAdder, BetterRanks (ItemsAdder Addon)]
+_Image Reference using [WorldChatter, PlaceHolderAPI, ItemsAdder, BetterRanks (ItemsAdder Addon)]_
 
