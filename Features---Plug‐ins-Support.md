@@ -1,0 +1,21 @@
+| Features | Software | Version | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| MiniMessage | Spigot, Bungee, Velocity and their forks | 1.7.X -> Latest | --- |
+| Sounds (BETA) | Bungee, Velocity and their forks | 1.8.X and 1.9.X | Spigot uses its own format to work so it works on all versions / Versions after 1.9 must type minecraft's sound format to work our custom format doesn't support it yet |
+
+# Supported Plug-ins!
+
+## PlaceholderAPI
+When PlaceholderAPI is used it will disable the built-in expressions to prevent conflict between WorldChatter and PlaceholderAPI<br/>
+Almost any text/message you can find the config files is supported by PlaceholderAPI!
+
+## Multiverse-Core
+When Multiverse-Core is enabled only, it will change the %player_place% expression to the World's aliases!<br/>
+it won't work if added with PlaceholderAPI
+
+## ItemsAdder
+ItemsAdder is indeed possible to use in WorldChatter with PlaceholderAPI to use custom ranks and etc!
+refer to the official [ItemAdder Placeholder Documentation](https://itemsadder.devs.beer/plugin-usage/placeholderapi) to learn more!
+![image](https://github.com/user-attachments/assets/fd0c793c-3e31-4521-9784-4e320f7826a9)
+Image Reference using [WorldChatter, PlaceHolderAPI, ItemsAdder, BetterRanks (ItemsAdder Addon)]
+
