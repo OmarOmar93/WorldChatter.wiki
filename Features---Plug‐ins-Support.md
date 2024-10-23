@@ -20,3 +20,11 @@ refer to the official **[ItemAdder Placeholder Documentation](https://itemsadder
 ![image](https://github.com/user-attachments/assets/fd0c793c-3e31-4521-9784-4e320f7826a9)
 _Image Reference using [WorldChatter, PlaceHolderAPI, ItemsAdder, BetterRanks (ItemsAdder Addon)]_
 
+# MiniMessage
+
+All you need to know that MiniMessage supports from 1.7.X all the way to the latest version in Spigot, BungeeCord and Velocity
+
+MiniMessage is available to use everywhere around the plugin!
+
+if you wanna learn how to use MiniMessage check out their [Documentation](https://docs.advntr.dev/minimessage/index.html)
+
