@@ -106,8 +106,8 @@ SwitchSettings:
   premessage: "&a%player_name% &ehas switched from &6%previous_server% &eto &f%current_server%"
   comessage: "&a%player_name% &ehas arrived from &6%previous_server%"
 ```
-`premessage` sends to the previous server!
-`comessage` sends to the current server!
+`premessage` sends to the previous server!<br/>
+`comessage` sends to the current server!<br/>
 All of these features are located in `messages.yml` file!
 ## Chat Locking
 This allows the staff/console to lock the chat from chatting or unlock it using `wc lock`!
