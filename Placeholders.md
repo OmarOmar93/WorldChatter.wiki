@@ -7,7 +7,7 @@ Currently the plugin has these available Placeholders!
 `%player_uuid%`
 `%player_place%`
 
-## Aliases Placeholders (Configurable in config)
+## Aliases Placeholders (Configurable)
 `%wc_player_name%`
 `%wc_player_place%`
 
