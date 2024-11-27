@@ -33,9 +33,9 @@ if you want to customize how to return the placeholders like players & places, n
 aliases:
   enabled: true
   place:
-    world: "&aOverworld - aka %player_place%&r"
+    world: "&aOverworld&r"
   player:
-    OmarOmar93: "<gradient>OmarOmar93 %player_ping%</gradient> &o&eTest Omar Yes"
+    OmarOmar93: "<gradient>OmarOmar93</gradient> &o&eTest Omar Yes"
 ```
 This if you want to get the player's place for an example but it returns just "World" you can change it to whatever you like!<br/>
 Same goes to player's names!<br/>
