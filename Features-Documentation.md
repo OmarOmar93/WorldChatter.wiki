@@ -25,6 +25,22 @@ ChatFormat:
 ```
 `Mode` presents player mode which makes a format to specific players / permissions mode which makes a format to specific permissions
 
+## Aliases
+This is where it takes WorldChatter's PlaceHolder to a new level!<br/>
+if you want to customize how to return the placeholders like players & places, now you can with 2 new placeholders!<br/> 
+`%wc_player_place%` and `%wc_player_name%`
+```yml
+aliases:
+  enabled: true
+  place:
+    world: "&aOverworld - aka %player_place%&r"
+  player:
+    OmarOmar93: "<gradient>OmarOmar93 %player_ping%</gradient> &o&eTest Omar Yes"
+```
+This if you want to get the player's place for an example but it returns just "World" you can change it to whatever you like!<br/>
+Same goes to player's names!<br/>
+It doesn't support PlaceholderAPI, well you're already editing a placeholder 💀 
+
 ## Anti-Swear
 This helps to prevent any sensitive or inappropriate words from your chat to help it keep it clean 😉
 ### BlackList
