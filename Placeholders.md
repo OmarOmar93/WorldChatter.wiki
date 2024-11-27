@@ -7,6 +7,10 @@ Currently the plugin has these available Placeholders!
 `%player_uuid%`
 `%player_place%`
 
+## Aliases Placeholders (Configurable in config)
+`%wc_player_name%`
+`%wc_player_place%`
+
 ## Velocity Placeholders | Available for Velocity by default
 `%player_ping%`
 `%player_clientbrand%`
