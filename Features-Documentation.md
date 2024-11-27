@@ -39,7 +39,7 @@ aliases:
 ```
 This if you want to get the player's place for an example but it returns just "World" you can change it to whatever you like!<br/>
 Same goes to player's names!<br/>
-It doesn't support PlaceholderAPI, well you're already editing a placeholder 💀 
+It doesn't support PlaceholderAPI's Placeholders, but it works with it, well you're already editing a placeholder 💀 
 
 ## Anti-Swear
 This helps to prevent any sensitive or inappropriate words from your chat to help it keep it clean 😉
