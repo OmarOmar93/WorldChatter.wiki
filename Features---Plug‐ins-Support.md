@@ -13,6 +13,10 @@ Almost any text/message you can find the config files is supported by Placeholde
 When Multiverse-Core is enabled only, it will change the %player_place% expression to the World's aliases!<br/>
 it won't work if added with PlaceholderAPI
 
+## LuckPerms
+LuckPerms is also Supported to use anywhere, Spigot, Bungee and Velocity you have 2 placeholders to use!
+`{player_prefix}` and `{player_suffix}`
+
 ## ItemsAdder
 ItemsAdder is indeed possible to use in WorldChatter with **PlaceholderAPI** to use custom ranks and etc!
 refer to the official **[ItemAdder Placeholder Documentation](https://itemsadder.devs.beer/plugin-usage/adding-content/font-images/placeholders#placeholderapi)** to learn more!
