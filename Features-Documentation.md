@@ -48,23 +48,42 @@ Where you can add your custom words to block using the Anti-Swear!
 ```yml
 AntiSwear: # Blocks any negative words from the player's message. - (it's bypassable for people with "worldchatter.bypass.antiswear" permission)
   enabled: true
+  sensitivity: 80 # Sensitivity threshold (percentage)
+  minimum: 2 # minimum characters to detect
   blacklist: # add other words to the blacklist
     - "word"
     - "word2"
 ```
+
 ### Whitelist
 Where you can prevent some words from getting blocked by the Anti-Swear!
 ```yml
 AntiSwear: # Blocks any negative words from the player's message. - (it's bypassable for people with "worldchatter.bypass.antiswear" permission)
   enabled: true
+  sensitivity: 80 # Sensitivity threshold (percentage)
+  minimum: 2 # minimum characters to detect
   blacklist: # add other words to the blacklist
     - "word"
     - "word2"
   whitelist: # whitelists the current blocked words
     - "im not adding a swear word"
 ```
+`sensitivity` This lets you know the threshold of the Anti-Swear's sensitivity like if you put 80% it will use only 20% it works in a reverse way<br/>
+`minimum` This is basically the minimum characters to let the Anti-Swear Detect!<br/>
 You can find this feature's configuration located in `security.yml` file!
  
+## Anti-Repeat
+This prevents players into repeating the same words or letters over and over again.
+```yml
+AntiRepeat: # Prevents users from sending the same message
+  enabled: true
+  messageLimit: 2 # Amount of stored messages
+  sensitivity: 20  # Sensitivity threshold (percentage)
+```
+`messageLimit` Maximum amount of messages to save to check for the repetition.
+`sensitivity` This lets you know the threshold of the Anti-Repeat's sensitivity like if you put 80% it will use only 20% it works in a reverse way<br/>
+
+
 
 ## Anti-ADs
 This prevents any player from sending URLs or IPs to the chat to avoid advertising!
