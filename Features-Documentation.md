@@ -80,7 +80,7 @@ AntiRepeat: # Prevents users from sending the same message
   messageLimit: 2 # Amount of stored messages
   sensitivity: 20  # Sensitivity threshold (percentage)
 ```
-`messageLimit` Maximum amount of messages to save to check for the repetition.
+`messageLimit` Maximum amount of messages to save to check for the repetition.<br/>
 `sensitivity` This lets you know the threshold of the Anti-Repeat's sensitivity like if you put 80% it will use only 20% it works in a reverse way<br/>
 
 
