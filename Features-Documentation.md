@@ -28,7 +28,7 @@ ChatFormat:
 ## Aliases
 This is where it takes WorldChatter's PlaceHolder to a new level!<br/>
 if you want to customize how to return the placeholders like players & places, now you can with 2 new placeholders!<br/> 
-`%wc_player_place%` and `%wc_player_name%`
+`{player_place}` and `{player_name}`
 ```yml
 aliases:
   enabled: true
