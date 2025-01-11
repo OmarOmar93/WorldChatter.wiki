@@ -2,23 +2,23 @@
 Currently the plugin has these available Placeholders!
 
 ## Default Placeholders
-`%player_name%`
-`%player_displayname%`
-`%player_uuid%`
-`%player_place%`
+`{player_name_raw}`
+`{player_displayname}`
+`{player_uuid}`
+`{player_place_raw}`
 
 ## Aliases Placeholders (Configurable)
 `{player_name}`
 `{player_place}`
 
 ## Velocity Placeholders | Available for Velocity by default
-`%player_ping%`
-`%player_clientbrand%`
-`%player_protocolversion%`
-`%player_protocol%`
+`{player_ping}`
+`{player_clientbrand}`
+`{player_protocolversion}`
+`{player_protocol%`
 
 ## Bungeecord Placeholders | Available for Bungeecord by default
-`%player_ping%`
+`{player_ping}`
 
 ## LuckPerms
 `{player_prefix}`
