@@ -41,6 +41,38 @@ This if you want to get the player's place for an example but it returns just "W
 Same goes to player's names!<br/>
 It doesn't support PlaceholderAPI's Placeholders, but it works with it, well you're already editing a placeholder 💀 
 
+## Channels
+Introducing the new **Channels** Feature!
+Add Places or Players **or both if you would like!** Into each other and priortize them from top to bottom according to the importance of each channel!
+```yml
+GlobalSending: true
+channels:
+  admin:
+    players:
+      - "OmarOmar93"
+      - "HoneySalted"
+      - "Notch"
+    places:
+      - "World"
+      - "Lobby"
+  main:
+    places:
+      - "world"
+      - "world_nether"
+      - "world_the_end"
+```
+
+## Debug Mode - (Implemented in Channels only Currently)
+The New Debug mode is what prints out more information about WorldChatter! like, Warnings, Errors and infos for each action happening inside the plugin!
+
+```yml
+debug:
+  enabled: true
+  info: "&7[&9WorldChatter Debugger &r| Info&7]&r "
+  warning: "&7[&9WorldChatter Debugger &r| &eWarning&7]&e "
+  error: "&7[&9WorldChatter Debugger &r| &4Error&7]&4 "
+```
+
 ## Anti-Swear
 This helps to prevent any sensitive or inappropriate words from your chat to help it keep it clean 😉
 ### BlackList
