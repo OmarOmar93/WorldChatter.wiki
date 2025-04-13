@@ -302,8 +302,21 @@ ASWLocation: "https://raw.githubusercontent.com/OmarOmar93/WCVersion/main/profan
 
 You can also add your own words or make new URLs or links to add ur own custom words to detect everytime WorldChatter opens!
 
-This feature is available in `system.yml` file!
+This Configuration is available in `system.yml` file!
 
+## Development Updates
+This allows for users to receive updates about the development builds of WorldChatter!
+```yml
+DevelopmentUpdates: false # Sends an update alert for the dev versions of WorldChatter!
+```
+This Configuration is available in `system.yml` file!
+
+## MiniMessage Player Formatting
+This allows Players to use MiniMessage's Format in chat!
+```yml
+MiniMessage: false # Allows players to use the MiniMessage Format in chat!
+```
+This Configuration is available in `player.yml` file!
 
 # MiniMessage
 Minimessage is a format library allows you to customize the messages and chat easier than ever!
