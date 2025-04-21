@@ -318,6 +318,35 @@ MiniMessage: false # Allows players to use the MiniMessage Format in chat!
 ```
 This Configuration is available in `player.yml` file!
 
+# Addons
+## WorldCaster
+
+### Timed Broadcast
+This allows to automatically send different messages to different places!
+```yml
+broadcast:
+  enabled: false
+  shufflemessages: true # each player has a different message false will make the same message to all players
+  places: # represents Worlds in bukkit/spigot but in bungeecord it represents servers!
+    "world": # enter the place name here
+      messages: ["Message 1", "Message 2", "Message 3"] # messages for the place
+      timer: 10 # how long will it take to send!
+      randomized: true # randomize from range of 0 to number you added in timer
+```
+`enabled` Enable and disable the Timed Broadcast Feature!<br/>
+`shufflemessages` This gives each player a different message in the same place if disabled it will send the same message to all players from the respective place<br/>
+`messages` This is a list of messages that would send in the following place name provided above it!<br/>
+`timer` Seconds to take to send a message to the specified place!<br/>
+`randomized` it will randomly select from 0 to the specified second in the `timer`<br/>
+
+### Broadcast Command
+You can use both `broadcast` or `bc` or `b` to broadcast a message to all players in all places! with MiniMessage Support!<br/>
+You can change it's prefix from the config!
+```yml
+prefix: "&a[WorldCaster]&r "
+```
+
+
 # MiniMessage
 Minimessage is a format library allows you to customize the messages and chat easier than ever!
 You can head to [This link!](https://docs.advntr.dev/minimessage/format.html) to know how to use it with WorldChatter!
